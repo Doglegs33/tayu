@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>노랑 DRT 버스 호출 서비스</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #FFFDF5;
+    }
+
+    .frame-wrapper {
+      width: 100vw;
+      height: 100vh;
+      border: none;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame-wrapper">
+    <iframe
+      id="drtFrame"
+      src="https://script.google.com/macros/s/AKfycbzphLXVoi0oikLX06XibR6BvF7veY8JQ-PowLxIiGLbCODzvS-CUM-sZlbYNS58pvguQw/exec"
+      title="노랑 DRT 버스 호출 서비스"
+      allow="geolocation *; clipboard-read *; clipboard-write *"
+      loading="eager"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</body>
+</html>
